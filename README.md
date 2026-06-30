@@ -1,5 +1,12 @@
 **School Management System**
 ----------------------------
+**Project URL**
+================
+https://schoolsoft.gt.tc/
+
+Email: hafiz@gmail.com
+
+Password: admin@2026#
 
 **Introduction**
 ================
